@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Revision: gave the clock an effective-immediately resignation date,
+# which reads funnier than a vague threat to stop ringing.
 """The alarm clock's own excuse for not waking you, in its voice.
 
 Drafts were scored on whether the clock sounds like a long-suffering
